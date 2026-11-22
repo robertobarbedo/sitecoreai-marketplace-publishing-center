@@ -15,6 +15,8 @@ show, the default options of the Publish and Force Publish buttons, extra
 status checks against your own endpoints, and custom action buttons (for
 example a cache revalidation call).
 
+![See if this page is really live - status, actions and activity](.screenshots/1%20-%20See%20if%20this%20page%20is%20really%20live%20-%20status%2C%20actions%20and%20activity.png)
+
 ## Features
 
 - **Status for the current page** — Editing, Live Database (Experience Edge)
@@ -91,6 +93,32 @@ For the Website check to report Updated, your front-end must render a meta
 element (named `Last-Modified` unless you change it in settings) whose
 `content` is the page item's `__Updated` value, exactly as Sitecore stores it
 (for example `20260506T120000Z`).
+
+## Screenshots
+
+**1. See if this page is really live - status, actions and activity**
+
+![See if this page is really live - status, actions and activity](.screenshots/1%20-%20See%20if%20this%20page%20is%20really%20live%20-%20status%2C%20actions%20and%20activity.png)
+
+**2. Add your own status checks, like search indexing**
+
+![Add your own status checks, like search indexing](.screenshots/2%20-%20Add%20your%20own%20status%20checks%2C%20like%20search%20indexing.png)
+
+**3. Your checks show next to the page status**
+
+![Your checks show next to the page status](.screenshots/3%20-%20Your%20checks%20show%20next%20to%20the%20page%20status.png)
+
+**4. Add your own action buttons, like clearing the Vercel cache**
+
+![Add your own action buttons, like clearing the Vercel cache](.screenshots/4%20-%20Add%20your%20own%20action%20buttons%2C%20like%20clearing%20the%20Vercel%20cache.png)
+
+**5. Your actions appear next to Publish**
+
+![Your actions appear next to Publish](.screenshots/5%20-%20Your%20actions%20appear%20next%20to%20Publish.png)
+
+**6. Settings - Choose what editors see in the panel**
+
+![Settings - Choose what editors see in the panel](.screenshots/6%20-%20Settings%20-%20Choose%20what%20editors%20see%20in%20the%20panel.png)
 
 ## Requirements
 
